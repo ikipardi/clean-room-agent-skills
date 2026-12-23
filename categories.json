@@ -1,6 +1,6 @@
 {
   "repository": "clean-room-agent-skills",
-  "skill_count": 39,
+  "skill_count": 47,
   "categories": {
     "Agent Operations & Safety": [
       {
@@ -50,6 +50,18 @@
       {
         "name": "reverse_engineer_artifact_ops",
         "path": "skills/reverse_engineer_artifact_ops/SKILL.md"
+      },
+      {
+        "name": "agent_control_plane_ops",
+        "path": "skills/agent_control_plane_ops/SKILL.md"
+      },
+      {
+        "name": "ai_team_governance_ops",
+        "path": "skills/ai_team_governance_ops/SKILL.md"
+      },
+      {
+        "name": "agent_artifact_shelf_ops",
+        "path": "skills/agent_artifact_shelf_ops/SKILL.md"
       }
     ],
     "Content & Media Production": [
@@ -104,6 +116,22 @@
       {
         "name": "brand_theme_poster_ops",
         "path": "skills/brand_theme_poster_ops/SKILL.md"
+      },
+      {
+        "name": "interactive_explainer_studio",
+        "path": "skills/interactive_explainer_studio/SKILL.md"
+      },
+      {
+        "name": "game_studio_ops",
+        "path": "skills/game_studio_ops/SKILL.md"
+      },
+      {
+        "name": "cad_agent_modeling_ops",
+        "path": "skills/cad_agent_modeling_ops/SKILL.md"
+      },
+      {
+        "name": "media_job_ops",
+        "path": "skills/media_job_ops/SKILL.md"
       }
     ],
     "Web Development": [
@@ -144,6 +172,10 @@
       {
         "name": "onchain_market_readonly_ops",
         "path": "skills/onchain_market_readonly_ops/SKILL.md"
+      },
+      {
+        "name": "public_research_reach_ops",
+        "path": "skills/public_research_reach_ops/SKILL.md"
       }
     ],
     "Business & Documents": [

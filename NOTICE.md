@@ -40,6 +40,15 @@ attribution, this notice and the in-skill note provide it.
 | customer_support_ops | abhinavxd/libredesk concept | AGPL-3.0; no code, text, or templates copied, nothing installed or forked |
 | career_opportunity_ops | career-ops-hq/career-ops concept | MIT; no code, text, or templates copied, nothing installed or forked |
 
+| agent_control_plane_ops | pingdotgg/t3code concept | MIT verified from LICENSE; no text or code copied, nothing installed, server not run |
+| ai_team_governance_ops | "The AI Team Pack" (Hyperautomation Labs) concept | No license stated in the audit note and none claimed; briefs and templates written from scratch, no verbatim quotes, paid product, install, API key, or sponsor used |
+| public_research_reach_ops | Panniantong/Agent-Reach; mvanhorn/last30days-skill | MIT verified from LICENSE for Agent-Reach; MIT per source post for last30days-skill, not verified from LICENSE. Neither installed, cloned, forked, or run; no code, text, or backend lists copied |
+| agent_artifact_shelf_ops | dropshelf/dropshelf concept | Apache-2.0 verified from LICENSE; no code, text, or rules copied, upstream not installed, forked, or run |
+| interactive_explainer_studio | Aaryan1524/Visualize concept | MIT; no text, code, engine, assets, or lessons copied, upstream not installed |
+| game_studio_ops | Donchitos/Claude-Code-Game-Studios; gamedev-skills/awesome-gamedev-agent-skills; danielwh2/sprite-stacking; xikhar/pixelcore | MIT; Apache-2.0 for awesome-gamedev-agent-skills; MIT; MIT. No installer, scripts, sponsors, galleries, or upstream skill content used |
+| cad_agent_modeling_ops | Public Repo Radar post (December 2026) on a headless Rust-based 3D modeling engine for AI agents; source repo not named in the audit note | Upstream license recorded as GPL-3.0-or-later; no upstream code or text used without separate license review |
+| media_job_ops | andrew-babo/muse4ai concept | MIT in repo; upstream README also states non-commercial and no affiliation with Meta, qualification kept as-is. No upstream app or binary used, no third-party account bridge |
+
 Product and company names (Cloudflare, GSAP, Reddit, ElevenLabs, and
 others) identify the subject of a workflow or a data source only. They
 do not imply endorsement, and vendor recommendations found upstream

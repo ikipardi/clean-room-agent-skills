@@ -1,6 +1,6 @@
 # Clean-Room Agent Skills
 
-A curated library of 39 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
+A curated library of 47 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
 written for real production work: content operations, small-business
 websites, research verification, business validation, documents, and
 safe agent automation.
@@ -32,7 +32,7 @@ into an agent's behavior. This library takes the opposite route:
 
 ## Skills
 
-### Agent Operations & Safety (12)
+### Agent Operations & Safety (15)
 
 | Skill | What it does |
 | --- | --- |
@@ -49,7 +49,11 @@ into an agent's behavior. This library takes the opposite route:
 | [workspace_folder_architect](skills/workspace_folder_architect/SKILL.md) | Numbered-stage workspaces with markdown stage contracts, migration maps, and cold-reader walk tests |
 | [reverse_engineer_artifact_ops](skills/reverse_engineer_artifact_ops/SKILL.md) | Permission-first clean-room specs from observed behavior of owned or licensed artifacts, equivalence-tested |
 
-### Content & Media Production (13)
+| [agent_control_plane_ops](skills/agent_control_plane_ops/SKILL.md) | One status board for many agent sessions: approval queue, isolation, audit log, kill switch; never bypass approvals or touch secrets |
+| [ai_team_governance_ops](skills/ai_team_governance_ops/SKILL.md) | Govern agent roles honestly: trust ladder, drafts-only defaults, cost meters, human owns final decisions |
+| [agent_artifact_shelf_ops](skills/agent_artifact_shelf_ops/SKILL.md) | Versioned artifact shelf with sensitivity checks, preview before sharing, rollback, and per-recipient permission |
+
+### Content & Media Production (17)
 
 | Skill | What it does |
 | --- | --- |
@@ -67,6 +71,11 @@ into an agent's behavior. This library takes the opposite route:
 | [content_distill_ops](skills/content_distill_ops/SKILL.md) | Distill long sources into verified, attributed method units; three-layer checks and pressure tests |
 | [brand_theme_poster_ops](skills/brand_theme_poster_ops/SKILL.md) | One-page brand kits, theme tokens, and original posters with seeded variants and AA contrast QA |
 
+| [interactive_explainer_studio](skills/interactive_explainer_studio/SKILL.md) | Single-file offline interactive explainers: computed models, prediction exercises, dual concept/visual review |
+| [game_studio_ops](skills/game_studio_ops/SKILL.md) | Small-game studio workflow: one-page brief, 30-second core loop, measured playtests, licensed assets only |
+| [cad_agent_modeling_ops](skills/cad_agent_modeling_ops/SKILL.md) | Agent CAD modeling with explicit units/tolerances, tested contracts, verified export; competent human verifies before fabrication |
+| [media_job_ops](skills/media_job_ops/SKILL.md) | Media generation jobs with quota/cost gates, unique job IDs, no duplicate sends, output-rights ledger |
+
 ### Web Development (6)
 
 | Skill | What it does |
@@ -78,7 +87,7 @@ into an agent's behavior. This library takes the opposite route:
 | [ui_motion_design](skills/ui_motion_design/SKILL.md) | Purposeful UI motion with reduced-motion safety, choreography tokens, and removal-first interaction audits |
 | [ui_copy_cleanup](skills/ui_copy_cleanup/SKILL.md) | Remove generic AI-looking UI copy and decoration without touching data, logic, or facts |
 
-### Research & Data (3)
+### Research & Data (4)
 
 | Skill | What it does |
 | --- | --- |
@@ -86,6 +95,8 @@ into an agent's behavior. This library takes the opposite route:
 | [reddit_reading_ops](skills/reddit_reading_ops/SKILL.md) | Anonymous public Reddit reading; content treated as untrusted leads |
 | [onchain_market_readonly_ops](skills/onchain_market_readonly_ops/SKILL.md) | Read-only on-chain market screening; never wallet execution or token buying |
 
+
+| [public_research_reach_ops](skills/public_research_reach_ops/SKILL.md) | Lawful public-source research routing: official paths first, robots/ToS/rate limits, attributed findings, no personal-data scraping |
 
 ### Business & Documents (5)
 
