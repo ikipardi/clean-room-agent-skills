@@ -1,8 +1,9 @@
 # Clean-Room Agent Skills
 
-A curated library of 19 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
+A curated library of 29 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
 written for real production work: content operations, small-business
-websites, research verification, and safe agent automation.
+websites, research verification, business validation, documents, and
+safe agent automation.
 
 Every skill here is an original playbook. Where a public repository
 inspired a general pattern, the source was audited first — license,
@@ -31,7 +32,7 @@ into an agent's behavior. This library takes the opposite route:
 
 ## Skills
 
-### Agent Operations & Safety (6)
+### Agent Operations & Safety (8)
 
 | Skill | What it does |
 | --- | --- |
@@ -41,8 +42,10 @@ into an agent's behavior. This library takes the opposite route:
 | [planning_with_files_ops](skills/planning_with_files_ops/SKILL.md) | Plan, verified state, and append-only log per task so long work resumes without repeats |
 | [adversarial_claim_verification](skills/adversarial_claim_verification/SKILL.md) | Falsification-first claim checking with a novelty gate and no self-grading |
 | [verified_research_qa](skills/verified_research_qa/SKILL.md) | Split claims into sub-claims, gather pro and contra primary evidence, verdict with confidence |
+| [engineering_discipline_ops](skills/engineering_discipline_ops/SKILL.md) | Spec, vertical-slice tickets, red-green-refactor, diagnosis loops, deep modules, and release gates |
+| [repo_agent_readiness_ops](skills/repo_agent_readiness_ops/SKILL.md) | Read-only repo inventory, evidence-backed gap report, selective context packs, and impact maps for agents |
 
-### Content & Media Production (7)
+### Content & Media Production (11)
 
 | Skill | What it does |
 | --- | --- |
@@ -53,14 +56,20 @@ into an agent's behavior. This library takes the opposite route:
 | [music_generation_brief](skills/music_generation_brief/SKILL.md) | Music briefs and a cost/rights gate before any paid generation service |
 | [voice_production_ops](skills/voice_production_ops/SKILL.md) | Narration scripts, pronunciation lexicon, voice direction, consent and output-rights checks |
 | [screenshot_form_guidance](skills/screenshot_form_guidance/SKILL.md) | Guide a user through forms from screenshots, one verified screen at a time |
+| [explainer_video](skills/explainer_video/SKILL.md) | Deterministic local explainer video: beat table, voice-first timing, captions, and frame-level QA |
+| [blender_3d_ops](skills/blender_3d_ops/SKILL.md) | Blender blockout to verified export: licensed assets, mesh cleanup metrics, rig checks, and contact-sheet QA |
+| [diagram_design_ops](skills/diagram_design_ops/SKILL.md) | Accessible single-file HTML/SVG diagrams chosen by the question, with collision and contrast checks |
+| [code_first_svg_media_ops](skills/code_first_svg_media_ops/SKILL.md) | Safe code-first SVG media: no scripts or external URLs, layered sources, and render-at-target-size QA |
 
-### Web Development (3)
+### Web Development (5)
 
 | Skill | What it does |
 | --- | --- |
 | [cloudflare_zero_cost_ops](skills/cloudflare_zero_cost_ops/SKILL.md) | Cloudflare Pages-first sites with a $0 gate and verified free-tier limits |
 | [gsap_motion_ops](skills/gsap_motion_ops/SKILL.md) | GSAP animation only after a written CSS-vs-GSAP choice gate, with reduced-motion fallback |
 | [webapp_qa_frontend](skills/webapp_qa_frontend/SKILL.md) | Landing pages and site QA: responsive, accessibility, forms, prioritized findings |
+| [react_ui_performance_ops](skills/react_ui_performance_ops/SKILL.md) | Measure-first React performance: waterfalls, bundle, re-renders, composition, and a nine-category UI QA checklist |
+| [ui_motion_design](skills/ui_motion_design/SKILL.md) | Purposeful UI motion with reduced-motion safety, choreography tokens, and removal-first interaction audits |
 
 ### Research & Data (3)
 
@@ -69,6 +78,14 @@ into an agent's behavior. This library takes the opposite route:
 | [rss_feeds_ops](skills/rss_feeds_ops/SKILL.md) | Read public RSS/Atom/JSON feeds safely, with SSRF guardrails and no accounts |
 | [reddit_reading_ops](skills/reddit_reading_ops/SKILL.md) | Anonymous public Reddit reading; content treated as untrusted leads |
 | [onchain_market_readonly_ops](skills/onchain_market_readonly_ops/SKILL.md) | Read-only on-chain market screening; never wallet execution or token buying |
+
+
+### Business & Documents (2)
+
+| Skill | What it does |
+| --- | --- |
+| [business_idea_validation_ops](skills/business_idea_validation_ops/SKILL.md) | Six-gate idea validation with sourced claims, weighted evidence scoring, and a GO / PIVOT / NO-GO verdict |
+| [document_services](skills/document_services/SKILL.md) | Proposals, decks, trackers, forms, and CVs with sourced figures, editable sources, and visual QA |
 
 ## How to use
 

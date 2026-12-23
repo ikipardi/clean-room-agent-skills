@@ -1,6 +1,6 @@
 {
   "repository": "clean-room-agent-skills",
-  "skill_count": 19,
+  "skill_count": 29,
   "categories": {
     "Agent Operations & Safety": [
       {
@@ -26,6 +26,14 @@
       {
         "name": "verified_research_qa",
         "path": "skills/verified_research_qa/SKILL.md"
+      },
+      {
+        "name": "engineering_discipline_ops",
+        "path": "skills/engineering_discipline_ops/SKILL.md"
+      },
+      {
+        "name": "repo_agent_readiness_ops",
+        "path": "skills/repo_agent_readiness_ops/SKILL.md"
       }
     ],
     "Content & Media Production": [
@@ -56,6 +64,22 @@
       {
         "name": "screenshot_form_guidance",
         "path": "skills/screenshot_form_guidance/SKILL.md"
+      },
+      {
+        "name": "explainer_video",
+        "path": "skills/explainer_video/SKILL.md"
+      },
+      {
+        "name": "blender_3d_ops",
+        "path": "skills/blender_3d_ops/SKILL.md"
+      },
+      {
+        "name": "diagram_design_ops",
+        "path": "skills/diagram_design_ops/SKILL.md"
+      },
+      {
+        "name": "code_first_svg_media_ops",
+        "path": "skills/code_first_svg_media_ops/SKILL.md"
       }
     ],
     "Web Development": [
@@ -70,6 +94,14 @@
       {
         "name": "webapp_qa_frontend",
         "path": "skills/webapp_qa_frontend/SKILL.md"
+      },
+      {
+        "name": "react_ui_performance_ops",
+        "path": "skills/react_ui_performance_ops/SKILL.md"
+      },
+      {
+        "name": "ui_motion_design",
+        "path": "skills/ui_motion_design/SKILL.md"
       }
     ],
     "Research & Data": [
@@ -84,6 +116,16 @@
       {
         "name": "onchain_market_readonly_ops",
         "path": "skills/onchain_market_readonly_ops/SKILL.md"
+      }
+    ],
+    "Business & Documents": [
+      {
+        "name": "business_idea_validation_ops",
+        "path": "skills/business_idea_validation_ops/SKILL.md"
+      },
+      {
+        "name": "document_services",
+        "path": "skills/document_services/SKILL.md"
       }
     ]
   }
