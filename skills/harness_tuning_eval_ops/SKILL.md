@@ -54,11 +54,62 @@ The model stays; the harness around it (prompt, guardrails, memory, skills, tool
 - **Keep failures, not just finals:** for creative and technical skills, store failed examples with causes; a final prompt alone does not teach where the logic breaks.
 - **Measure before and after:** compare starting context bytes and skill-selection accuracy on the fixed set; keep only if context drops with no task regression.
 
+## Measured harness recursion (clean-room)
+
+Patterns adapted at the abstract level from google-research/harness2
+(Apache-2.0, audited 24 Dec 2026): the framework is not installed, its
+paid benchmarks are not run, external executors are not adopted without
+a gate, and harness edits are never auto-applied. Upstream gain claims
+are the maker's README claims, not evidence in the operator's setup.
+
+1. **Map the eight components.** Every proposed edit names its
+   component: system prompt, guardrails, memory, tool guidance,
+   subagents, skills, scripts, or plugins. An edit without a component
+   is a vague proposal; reject it before probing. Guardrails stay
+   frozen (hard rule 2); approval and credential changes are
+   human-only, outside the loop.
+2. **Invariant vs domain edits.** Separate invariant edits (apply to
+   every task: skill routing, report format, resume snapshots) from
+   domain edits (one workstream only). A winning invariant may be
+   promoted to the general harness; a winning domain edit stays in its
+   domain and is not generalized without probing another domain.
+3. **Propose–Probe–Compose by behavioral contrast.** Propose an edit,
+   probe its effect on the same task against the baseline, and compose
+   only from measured behavioral contrast — score or metric delta,
+   cost, time, violations — without needing ground truth or an answer
+   rubric. Rubrics still stay invisible to the variant (hard rule 4).
+4. **Recursion budget k.** Fix k before starting: parallel means at
+   most k invariant plus k domain candidates; sequential means k
+   successive steps. k always travels with a total cost and time
+   ceiling; raising k mid-run needs a new cost gate from the operator.
+   Default k is 1–2 at zero cost.
+5. **Parallel vs sequential.** Parallel explores wider when the failure
+   cause is unclear and probes are cheap and independent. Sequential
+   refines deeper when one edit has proven itself and the next step
+   depends on it. Parallel multiplies cost; with paid probes, small-k
+   sequential goes first.
+6. **Improvement harness as an evidence ledger.** A lesson is promoted
+   into a skill or memory only after its probe wins — delta beyond the
+   doubt band, zero violations, inside budget — recorded with
+   component, invariant/domain kind, delta, cost, and evidence.
+   Unproven proposals stay ledger candidates, not rules.
+7. **Stop and rollback.** Stop when the k, cost, or time budget is
+   spent, after two cycles without a measured win, or on any guardrail
+   violation. A composed edit that regresses on real work is rolled
+   back to the intact baseline harness, and its lesson is demoted in
+   the ledger with the cause.
+8. **Deterministic decision aid.** Compose/reject/probe-again decisions
+   can be checked by a small local script that reads probe-result JSON
+   and returns a decision with reasons, enforcing the guardrail veto
+   and budget caps. It executes nothing from the JSON; the final
+   decision stays human.
+
 ## QA gate
 
 - Baseline and variant ran the identical frozen set; the ledger shows cost for both.
 - Kept changes improved the target with zero regressions; everything else was discarded and noted.
 - Guardrails, permissions, and approval tiers are byte-identical before and after.
+- Every composed edit names one of the eight components and its invariant/domain kind, won its probe beyond the doubt band with zero violations, and stayed inside the k, cost, and time budget; promoted lessons carry delta and evidence in the ledger.
 
 ## Attribution
 
