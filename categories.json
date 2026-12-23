@@ -1,0 +1,90 @@
+{
+  "repository": "clean-room-agent-skills",
+  "skill_count": 19,
+  "categories": {
+    "Agent Operations & Safety": [
+      {
+        "name": "clean_room_skill_audit",
+        "path": "skills/clean_room_skill_audit/SKILL.md"
+      },
+      {
+        "name": "approval_tiers_ops",
+        "path": "skills/approval_tiers_ops/SKILL.md"
+      },
+      {
+        "name": "agent_memory_learning_loop",
+        "path": "skills/agent_memory_learning_loop/SKILL.md"
+      },
+      {
+        "name": "planning_with_files_ops",
+        "path": "skills/planning_with_files_ops/SKILL.md"
+      },
+      {
+        "name": "adversarial_claim_verification",
+        "path": "skills/adversarial_claim_verification/SKILL.md"
+      },
+      {
+        "name": "verified_research_qa",
+        "path": "skills/verified_research_qa/SKILL.md"
+      }
+    ],
+    "Content & Media Production": [
+      {
+        "name": "multi_platform_content_queue",
+        "path": "skills/multi_platform_content_queue/SKILL.md"
+      },
+      {
+        "name": "short_form_content_ops",
+        "path": "skills/short_form_content_ops/SKILL.md"
+      },
+      {
+        "name": "stickman_shorts_ops",
+        "path": "skills/stickman_shorts_ops/SKILL.md"
+      },
+      {
+        "name": "hyperframes_ops",
+        "path": "skills/hyperframes_ops/SKILL.md"
+      },
+      {
+        "name": "music_generation_brief",
+        "path": "skills/music_generation_brief/SKILL.md"
+      },
+      {
+        "name": "voice_production_ops",
+        "path": "skills/voice_production_ops/SKILL.md"
+      },
+      {
+        "name": "screenshot_form_guidance",
+        "path": "skills/screenshot_form_guidance/SKILL.md"
+      }
+    ],
+    "Web Development": [
+      {
+        "name": "cloudflare_zero_cost_ops",
+        "path": "skills/cloudflare_zero_cost_ops/SKILL.md"
+      },
+      {
+        "name": "gsap_motion_ops",
+        "path": "skills/gsap_motion_ops/SKILL.md"
+      },
+      {
+        "name": "webapp_qa_frontend",
+        "path": "skills/webapp_qa_frontend/SKILL.md"
+      }
+    ],
+    "Research & Data": [
+      {
+        "name": "rss_feeds_ops",
+        "path": "skills/rss_feeds_ops/SKILL.md"
+      },
+      {
+        "name": "reddit_reading_ops",
+        "path": "skills/reddit_reading_ops/SKILL.md"
+      },
+      {
+        "name": "onchain_market_readonly_ops",
+        "path": "skills/onchain_market_readonly_ops/SKILL.md"
+      }
+    ]
+  }
+}

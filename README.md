@@ -1,0 +1,119 @@
+# Clean-Room Agent Skills
+
+A curated library of 19 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
+written for real production work: content operations, small-business
+websites, research verification, and safe agent automation.
+
+Every skill here is an original playbook. Where a public repository
+inspired a general pattern, the source was audited first — license,
+scripts and installers, paid sponsors, API-key flows, and personal-data
+collection — and only the safe pattern was re-implemented in original
+words. No upstream text, code, templates, or installers were copied or
+run. Inspiration sources and their licenses are recorded in
+[NOTICE.md](NOTICE.md) and inside the relevant skills.
+
+## Why clean-room
+
+Agent skills are instructions an AI will follow with your tools, your
+accounts, and sometimes your money. Installing them unexamined is how
+sponsor funnels, credential leaks, and personal-data collection get
+into an agent's behavior. This library takes the opposite route:
+
+- **Audit before trust** — license, scripts, sponsors, API keys, and
+  data collection are checked before anything is adapted.
+- **Hard rules first** — every skill opens with its non-negotiables:
+  cost stated up front, zero-cost default, no credentials in chat, no
+  personal-data collection, pacing that never looks like spam.
+- **Verified, not claimed** — work is reported from evidence (live URL,
+  ledger state, test output), never from intention or queue acceptance.
+- **Original content only** — reference material may teach structure;
+  it is never copied, re-uploaded, or imitated as someone else's work.
+
+## Skills
+
+### Agent Operations & Safety (6)
+
+| Skill | What it does |
+| --- | --- |
+| [clean_room_skill_audit](skills/clean_room_skill_audit/SKILL.md) | Audit third-party skills for license, scripts, sponsors, API keys, and data collection; adapt safe patterns clean-room |
+| [approval_tiers_ops](skills/approval_tiers_ops/SKILL.md) | Four approval tiers with narrowest-scope trust; payments, deletion, and credentials are never automatic |
+| [agent_memory_learning_loop](skills/agent_memory_learning_loop/SKILL.md) | Durable memory, search-before-asking, and promoting proven workflows into reusable skills |
+| [planning_with_files_ops](skills/planning_with_files_ops/SKILL.md) | Plan, verified state, and append-only log per task so long work resumes without repeats |
+| [adversarial_claim_verification](skills/adversarial_claim_verification/SKILL.md) | Falsification-first claim checking with a novelty gate and no self-grading |
+| [verified_research_qa](skills/verified_research_qa/SKILL.md) | Split claims into sub-claims, gather pro and contra primary evidence, verdict with confidence |
+
+### Content & Media Production (7)
+
+| Skill | What it does |
+| --- | --- |
+| [multi_platform_content_queue](skills/multi_platform_content_queue/SKILL.md) | Batch publishing across platforms as one paced queue with a verified ledger and duplicate checks |
+| [short_form_content_ops](skills/short_form_content_ops/SKILL.md) | Original short-form video: hook batches, share-first design, cover system, retention diagnosis |
+| [stickman_shorts_ops](skills/stickman_shorts_ops/SKILL.md) | Code-first stickman and 2D character shorts, rendered locally with deterministic QA |
+| [hyperframes_ops](skills/hyperframes_ops/SKILL.md) | Local HTML-to-video production, frame by frame, no cloud render credits |
+| [music_generation_brief](skills/music_generation_brief/SKILL.md) | Music briefs and a cost/rights gate before any paid generation service |
+| [voice_production_ops](skills/voice_production_ops/SKILL.md) | Narration scripts, pronunciation lexicon, voice direction, consent and output-rights checks |
+| [screenshot_form_guidance](skills/screenshot_form_guidance/SKILL.md) | Guide a user through forms from screenshots, one verified screen at a time |
+
+### Web Development (3)
+
+| Skill | What it does |
+| --- | --- |
+| [cloudflare_zero_cost_ops](skills/cloudflare_zero_cost_ops/SKILL.md) | Cloudflare Pages-first sites with a $0 gate and verified free-tier limits |
+| [gsap_motion_ops](skills/gsap_motion_ops/SKILL.md) | GSAP animation only after a written CSS-vs-GSAP choice gate, with reduced-motion fallback |
+| [webapp_qa_frontend](skills/webapp_qa_frontend/SKILL.md) | Landing pages and site QA: responsive, accessibility, forms, prioritized findings |
+
+### Research & Data (3)
+
+| Skill | What it does |
+| --- | --- |
+| [rss_feeds_ops](skills/rss_feeds_ops/SKILL.md) | Read public RSS/Atom/JSON feeds safely, with SSRF guardrails and no accounts |
+| [reddit_reading_ops](skills/reddit_reading_ops/SKILL.md) | Anonymous public Reddit reading; content treated as untrusted leads |
+| [onchain_market_readonly_ops](skills/onchain_market_readonly_ops/SKILL.md) | Read-only on-chain market screening; never wallet execution or token buying |
+
+## How to use
+
+Each skill is a single `SKILL.md` with YAML frontmatter (`name`,
+`description`) followed by hard rules, a workflow, and a QA gate. Copy
+a skill folder into your agent's skill directory, or paste the file
+into your agent's instructions. The `description` states the trigger
+and the boundaries, so an agent that selects skills by description can
+route to it without loading the whole library.
+
+[categories.json](categories.json) maps every skill to its category
+and path for tooling that indexes the library.
+
+## Security policy
+
+- No skill here asks for passwords, one-time codes, API keys, or
+  identity documents in chat, and none collects personal data or sends
+  telemetry.
+- No skill installs upstream code. Where a workflow mentions a service,
+  the paid or account-requiring path is a stated cost decision for the
+  operator, never a silent default.
+- Read-only means read-only: market analysis never touches a wallet,
+  research reading never posts or votes, form guidance never receives
+  the user's sensitive values.
+
+## Repository structure
+
+```text
+README.md          this index
+NOTICE.md          inspiration sources and their licenses
+LICENSE            MIT
+categories.json    skill -> category + path manifest
+skills/<name>/SKILL.md
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE). Third-party inspiration notices that must
+travel with adaptations are listed in [NOTICE.md](NOTICE.md).
+
+## Contact
+
+- Portfolio: https://faridhawami.pages.dev/
+- LinkedIn: https://www.linkedin.com/in/faridhawami
+- X: https://x.com/airdropfarid
+
+Open to remote collaboration on AI automation, creator-commerce
+systems, and small-business websites.
