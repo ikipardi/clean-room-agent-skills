@@ -1,6 +1,6 @@
 # Clean-Room Agent Skills
 
-A curated library of 29 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
+A curated library of 39 AI agent skills by [Farid Hawami](https://faridhawami.pages.dev/),
 written for real production work: content operations, small-business
 websites, research verification, business validation, documents, and
 safe agent automation.
@@ -32,7 +32,7 @@ into an agent's behavior. This library takes the opposite route:
 
 ## Skills
 
-### Agent Operations & Safety (8)
+### Agent Operations & Safety (12)
 
 | Skill | What it does |
 | --- | --- |
@@ -44,8 +44,12 @@ into an agent's behavior. This library takes the opposite route:
 | [verified_research_qa](skills/verified_research_qa/SKILL.md) | Split claims into sub-claims, gather pro and contra primary evidence, verdict with confidence |
 | [engineering_discipline_ops](skills/engineering_discipline_ops/SKILL.md) | Spec, vertical-slice tickets, red-green-refactor, diagnosis loops, deep modules, and release gates |
 | [repo_agent_readiness_ops](skills/repo_agent_readiness_ops/SKILL.md) | Read-only repo inventory, evidence-backed gap report, selective context packs, and impact maps for agents |
+| [cli_harness_ops](skills/cli_harness_ops/SKILL.md) | Narrow agent-native CLI harnesses over official software paths: dry-run, dual output, tests, safety gates |
+| [harness_tuning_eval_ops](skills/harness_tuning_eval_ops/SKILL.md) | Measurable agent-setup tuning: frozen task set, one variable per trial, frozen guardrails, rollback |
+| [workspace_folder_architect](skills/workspace_folder_architect/SKILL.md) | Numbered-stage workspaces with markdown stage contracts, migration maps, and cold-reader walk tests |
+| [reverse_engineer_artifact_ops](skills/reverse_engineer_artifact_ops/SKILL.md) | Permission-first clean-room specs from observed behavior of owned or licensed artifacts, equivalence-tested |
 
-### Content & Media Production (11)
+### Content & Media Production (13)
 
 | Skill | What it does |
 | --- | --- |
@@ -60,8 +64,10 @@ into an agent's behavior. This library takes the opposite route:
 | [blender_3d_ops](skills/blender_3d_ops/SKILL.md) | Blender blockout to verified export: licensed assets, mesh cleanup metrics, rig checks, and contact-sheet QA |
 | [diagram_design_ops](skills/diagram_design_ops/SKILL.md) | Accessible single-file HTML/SVG diagrams chosen by the question, with collision and contrast checks |
 | [code_first_svg_media_ops](skills/code_first_svg_media_ops/SKILL.md) | Safe code-first SVG media: no scripts or external URLs, layered sources, and render-at-target-size QA |
+| [content_distill_ops](skills/content_distill_ops/SKILL.md) | Distill long sources into verified, attributed method units; three-layer checks and pressure tests |
+| [brand_theme_poster_ops](skills/brand_theme_poster_ops/SKILL.md) | One-page brand kits, theme tokens, and original posters with seeded variants and AA contrast QA |
 
-### Web Development (5)
+### Web Development (6)
 
 | Skill | What it does |
 | --- | --- |
@@ -70,6 +76,7 @@ into an agent's behavior. This library takes the opposite route:
 | [webapp_qa_frontend](skills/webapp_qa_frontend/SKILL.md) | Landing pages and site QA: responsive, accessibility, forms, prioritized findings |
 | [react_ui_performance_ops](skills/react_ui_performance_ops/SKILL.md) | Measure-first React performance: waterfalls, bundle, re-renders, composition, and a nine-category UI QA checklist |
 | [ui_motion_design](skills/ui_motion_design/SKILL.md) | Purposeful UI motion with reduced-motion safety, choreography tokens, and removal-first interaction audits |
+| [ui_copy_cleanup](skills/ui_copy_cleanup/SKILL.md) | Remove generic AI-looking UI copy and decoration without touching data, logic, or facts |
 
 ### Research & Data (3)
 
@@ -80,12 +87,15 @@ into an agent's behavior. This library takes the opposite route:
 | [onchain_market_readonly_ops](skills/onchain_market_readonly_ops/SKILL.md) | Read-only on-chain market screening; never wallet execution or token buying |
 
 
-### Business & Documents (2)
+### Business & Documents (5)
 
 | Skill | What it does |
 | --- | --- |
 | [business_idea_validation_ops](skills/business_idea_validation_ops/SKILL.md) | Six-gate idea validation with sourced claims, weighted evidence scoring, and a GO / PIVOT / NO-GO verdict |
 | [document_services](skills/document_services/SKILL.md) | Proposals, decks, trackers, forms, and CVs with sourced figures, editable sources, and visual QA |
+| [contract_trap_review_ops](skills/contract_trap_review_ops/SKILL.md) | Pre-signing contract and terms trap scan: exact clause citations, risk scores, simple redlines; not legal advice |
+| [customer_support_ops](skills/customer_support_ops/SKILL.md) | Shared-inbox support ops: triage, earned macros, honest SLAs, human-approved AI drafts |
+| [career_opportunity_ops](skills/career_opportunity_ops/SKILL.md) | Score opportunities 1–5 against a real profile, tailor honest drafts, human presses Submit |
 
 ## How to use
 

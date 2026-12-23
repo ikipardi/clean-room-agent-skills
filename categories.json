@@ -1,6 +1,6 @@
 {
   "repository": "clean-room-agent-skills",
-  "skill_count": 29,
+  "skill_count": 39,
   "categories": {
     "Agent Operations & Safety": [
       {
@@ -34,6 +34,22 @@
       {
         "name": "repo_agent_readiness_ops",
         "path": "skills/repo_agent_readiness_ops/SKILL.md"
+      },
+      {
+        "name": "cli_harness_ops",
+        "path": "skills/cli_harness_ops/SKILL.md"
+      },
+      {
+        "name": "harness_tuning_eval_ops",
+        "path": "skills/harness_tuning_eval_ops/SKILL.md"
+      },
+      {
+        "name": "workspace_folder_architect",
+        "path": "skills/workspace_folder_architect/SKILL.md"
+      },
+      {
+        "name": "reverse_engineer_artifact_ops",
+        "path": "skills/reverse_engineer_artifact_ops/SKILL.md"
       }
     ],
     "Content & Media Production": [
@@ -80,6 +96,14 @@
       {
         "name": "code_first_svg_media_ops",
         "path": "skills/code_first_svg_media_ops/SKILL.md"
+      },
+      {
+        "name": "content_distill_ops",
+        "path": "skills/content_distill_ops/SKILL.md"
+      },
+      {
+        "name": "brand_theme_poster_ops",
+        "path": "skills/brand_theme_poster_ops/SKILL.md"
       }
     ],
     "Web Development": [
@@ -102,6 +126,10 @@
       {
         "name": "ui_motion_design",
         "path": "skills/ui_motion_design/SKILL.md"
+      },
+      {
+        "name": "ui_copy_cleanup",
+        "path": "skills/ui_copy_cleanup/SKILL.md"
       }
     ],
     "Research & Data": [
@@ -126,6 +154,18 @@
       {
         "name": "document_services",
         "path": "skills/document_services/SKILL.md"
+      },
+      {
+        "name": "contract_trap_review_ops",
+        "path": "skills/contract_trap_review_ops/SKILL.md"
+      },
+      {
+        "name": "customer_support_ops",
+        "path": "skills/customer_support_ops/SKILL.md"
+      },
+      {
+        "name": "career_opportunity_ops",
+        "path": "skills/career_opportunity_ops/SKILL.md"
       }
     ]
   }

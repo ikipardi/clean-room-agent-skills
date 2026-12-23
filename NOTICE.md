@@ -29,6 +29,16 @@ attribution, this notice and the in-skill note provide it.
 | code_first_svg_media_ops | Qwen-SVG technical report (arXiv:2612.15631); fand/vfx-js | CC BY 4.0 for the report, credited here and in the skill, no code or weights used; MIT for vfx-js, library and presets not installed |
 | document_services | anthropics/skills document-skill concepts (docx/pdf/pptx/xlsx); OpenAI pdf skill concept | Apache-2.0 per folder for anthropics/skills at audit; OpenAI pdf skill license was not stated in the audit note, generic concept only, nothing copied |
 | business_idea_validation_ops | realvincentuche/business-idea-research-skill | MIT verified from LICENSE at audit; no upstream code, text, parameters, or templates copied, upstream not installed or forked |
+| ui_copy_cleanup | unslop by Damir Sokolovsky (github.com/heydamir/unslop); felipebasurto/unslop-ui | Whole-screen audit and copy-cleanup patterns licensed CC BY 4.0, credited here and in the skill, rewritten in original words; MIT for unslop-ui. No upstream text, rule lists, scripts, or assets copied |
+| cli_harness_ops | HKUDS/CLI-Anything concept | Apache-2.0, audited at README level; no code, registry, or install commands taken |
+| harness_tuning_eval_ops | google-research/harness2; microsoft/FreeHand; mksglu/context-mode; public orchestration writing | Apache-2.0; MIT; Elastic License 2.0 source-available for context-mode, abstract pattern only, no plugin, hooks, code, or session recording used |
+| workspace_folder_architect | RinDig/icm-architect; ICM method (Van Clief & McDermott paper) | MIT; no text, templates, or scripts copied |
+| reverse_engineer_artifact_ops | morluto/rea; kalil0321/reverse-api-engineer | MIT verified from LICENSE for both; public README/search results only for the latter, nothing installed or run |
+| content_distill_ops | kangarooking/cangjie-skill method idea | Source license not assumed; general method idea only, no text or code copied |
+| brand_theme_poster_ops | anthropics/skills canvas-design, theme-factory, brand-guidelines, algorithmic-art concepts; nextlevelbuilder/ui-ux-pro-max-skill method | Pattern level only, per-folder license text not re-verified, no preset themes, fonts, templates, or branding taken; MIT for ui-ux-pro-max method, dataset and scripts not taken |
+| contract_trap_review_ops | evolsb/claude-legal-skill concept | MIT from public search results; no text, code, or samples copied, not legal advice |
+| customer_support_ops | abhinavxd/libredesk concept | AGPL-3.0; no code, text, or templates copied, nothing installed or forked |
+| career_opportunity_ops | career-ops-hq/career-ops concept | MIT; no code, text, or templates copied, nothing installed or forked |
 
 Product and company names (Cloudflare, GSAP, Reddit, ElevenLabs, and
 others) identify the subject of a workflow or a data source only. They
