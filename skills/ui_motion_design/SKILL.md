@@ -63,3 +63,54 @@ Readable text and button contrast, touch targets large enough, visible keyboard 
 ## Attribution
 
 Original clean-room playbook informed by general concepts from emilkowalski/skills (MIT), MengTo/Skills (MIT), nextlevelbuilder/ui-ux-pro-max-skill (MIT), LottieFiles/motion-design-skill (MIT), affaan-m/ECC (MIT), ibelick/ui-skills (MIT), bangtutorial/bang-motion (MIT), and satyaxbt/reel-skills (MIT). No upstream text, scripts, style packs, assets, installers, or paid upsells were copied, installed, or run.
+
+## Demo-first packaging and frame-compare persistence
+
+Abstract patterns from demo-first skill libraries for landing pages,
+games, and film (MIT); no upstream text, code, assets, screenshots,
+or course funnels were taken. For client web-design demos and
+portfolio pieces:
+
+1. **Runnable demo before claims.** Every visual effect offered for
+   sale ships with one original demo that opens with no install: a
+   single self-contained HTML file or the client's own starter, with
+   no external CDN or assets unless the license is clear and the
+   cost is stated up front. A skill without a runnable demo is a
+   promise, not evidence.
+2. **Frame evidence, not showcase stills.** Attach frames at matched
+   time points before/after (start, contact, peak, settle) plus one
+   unchanged control frame. Judge at real display size and in
+   motion, not only the prettiest still. Other people's model or
+   build-time claims are not evidence.
+3. **Budgeted frame-compare loop.** Play or render the exact moment
+   complained about, rank the failure that most changes what the
+   user sees or can do, write one cause, one change, and one
+   observation that would disprove it, then replay the same route
+   plus one control. If the same flaw survives two similar
+   adjustments, change the experiment — inspect actually loaded
+   bytes, transforms, render order, and animation clocks — instead
+   of adding a third particle increase. Stop at the round, time,
+   and cost budget agreed up front; finish only when outcomes are
+   verified and a fresh attempt to break the result from the reverse
+   route, worst light, reload, and load finds no meaningful repair
+   in scope.
+4. **Written visual performance budget.** The client's weakest
+   target device, 360px width, reduced-motion yielding a still
+   final state that stays readable, a touch fallback that never
+   steals scrolling, a no-WebGL fallback of static content that
+   still sells, and controls that stay clickable while the effect
+   runs. An effect that blocks reading, clicking, or forms is
+   rejected however beautiful it is.
+5. **Private per-project provenance.** Keep a private history file:
+   client/operator prompts and corrections, tools and models,
+   skills used, source and license of every asset, reversed
+   decisions, and outcome evidence. Never publish the raw history;
+   a public edition (case study or tutorial) is prepared and
+   reviewed separately, with no credentials, private contacts,
+   machine paths, or restricted media. A file being present in a
+   repository does not prove commercial rights to it.
+6. **Asset and service gate.** Paid image/3D/video models, stock
+   photos, fonts, and CDN libraries are cost-plus-license decisions
+   stated up front, never silent defaults. Third-party character or
+   brand assets never enter a client demo without written rights;
+   replace them with original generic assets.
