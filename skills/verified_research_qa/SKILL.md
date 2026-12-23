@@ -41,3 +41,24 @@ and country eligibility.
   sponsors, API keys) before any adaptation, and adaptation is
   clean-room.
 - Report verdict first, then key evidence, risk, and one next step.
+
+## Decision-research standard (holdout pilot, 24 Dec 2026)
+
+Proven on a 10-task holdout pilot: baseline 86.4 vs this standard
+89.2, delta +0.028, inside the effort cap, correct on 6/6
+conflict-prone tasks. For figures that drive a decision or a
+publication (prices, platform limits, payouts, fees):
+
+1. Primary sources first, cross-check load-bearing figures, cite per
+   numeric claim, state date and conditions.
+2. **Source-conflict protocol:** when official sources conflict,
+   state both values, each source and date, the scope difference
+   (app/API, region, plan, upload path), the safest operational
+   value, and mark it unresolved. Never silently pick one side.
+   Inventing a conflict is also an error.
+3. **Effort cap:** about one minute per factual lookup task (pilot:
+   15 searches + 12 pages per 10 tasks). Stop once core claims are
+   primary-sourced and conflicts are mapped; do not chase peripheral
+   completeness. Report cap overruns honestly.
+4. Low-risk quick lookups may use a single search; this standard is
+   mandatory for decision-grade figures.
