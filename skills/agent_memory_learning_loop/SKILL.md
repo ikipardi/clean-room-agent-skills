@@ -90,3 +90,37 @@ human decisions.
    cleanup (skill count, memory bytes, near-duplicate pairs) in a
    ledger; promote the lesson only when numbers improve without
    regression.
+
+## No-bluff evidence gate before reporting done
+
+Never report "done" with adjectives alone. Every completion claim
+must pass a mechanical evidence gate (a small stdlib checker that
+verifies records and never executes commands from its input):
+
+1. **Atomic claims.** One claim = one checkable result; split
+   "everything is done" into per-deliverable claims.
+2. **Evidence attached.** Each claim carries at least one of: an
+   existing non-empty evidence file (hash recorded), a commit, or
+   a live link that was opened and read back. No evidence means
+   rejected, not reported as done.
+3. **Code work needs exit code + diff.** Record the command, its
+   exit code (must be 0), and an output tail; a claim that files
+   changed needs a non-empty diff stat. A nonzero exit, or a test
+   that never ran, means not done — say so plainly.
+4. **Real logs and tests, not summaries.** Every number in a
+   report must point at its source (tool output, remote readback,
+   probe result). An independent judge worker is reserved for
+   high-risk, hard-to-reverse claims; routine work uses the
+   mechanical gate.
+5. **Undo recorded before destructive actions.** Backup plus
+   rollback steps written first; no rollback, no run.
+6. **No auto-approve.** Approval is the operator's gate.
+   Keep-alive, probe, or hook machinery that approves its own
+   approval cards, self-installs, or edits its own guardrails is
+   rejected regardless of claimed time savings.
+7. **Stuck means report the blocker.** Login walls, 403s, rate
+   limits, missing permission: report the exact blocker, what is
+   verified, and what is not. Learning new methods from public
+   sources requires operator confirmation and clean-room
+   adaptation; quota monitoring via account cookies/tokens is
+   rejected.
