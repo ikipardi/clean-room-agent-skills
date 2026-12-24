@@ -84,3 +84,29 @@ templates, channel styles, or sponsor recommendations are used.
   resources explicitly.
 - One failed check means held and fixed at the source, then re-rendered and re-checked —
   never published by force.
+
+## License and voice-consent gate for local video pipelines
+
+"Free to download" is not "free of license", and "runs locally" is not
+"runs lightly". Before any local video tool touches monetized content,
+record four things per tool: code license, model/asset license (often
+different from the code), real hardware needs (Vulkan/CUDA GPU, RAM,
+download size), and its funnel (posting service, API, sponsor). Verified
+examples from a December 2026 audit of seven "free studio" tools: a
+code-driven renderer free for commercial use only for individuals and
+for-profit teams up to three employees; an AGPL upscaler that requires a
+Vulkan GPU; a background remover whose segmentation models each carry
+their own license, one with separate terms left unverified and therefore
+unused; an MIT voice-cloning model archived without support whose
+multilingual pack omits the target language. Voice cloning always needs
+the voice owner's written consent with scope, whatever the code license
+says; an AI watermark is not consent.
+
+**Validated episode manifest before render.** Each episode carries a JSON
+manifest: scenes with durations, word-level caption timestamps, every
+asset with its license, music with its license, voice mode (own
+recording, licensed synthetic stock, or clone with written consent and
+scope), aspect ratio, and loudness target. A small validator rejects the
+render when an asset lacks a license, a clone lacks consent, captions
+overlap or overrun a scene, or loudness is out of range. Render only from
+a passing manifest; frame QC after render stays mandatory.

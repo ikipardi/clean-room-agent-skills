@@ -49,6 +49,8 @@ attribution, this notice and the in-skill note provide it.
 | cad_agent_modeling_ops | Public Repo Radar post (December 2026) on a headless Rust-based 3D modeling engine for AI agents; source repo not named in the audit note | Upstream license recorded as GPL-3.0-or-later; no upstream code or text used without separate license review |
 | media_job_ops | andrew-babo/muse4ai concept | MIT in repo; upstream README also states non-commercial and no affiliation with Meta, qualification kept as-is. No upstream app or binary used, no third-party account bridge |
 
+| explainer_video (license/voice gate) | Public December 2026 post listing seven local video tools (Remotion, Manim, Chatterbox, Faster Whisper, Rembg, Upscayl, ContentSkills); licenses audited from each repo | Remotion source-available two-tier license; Manim/Chatterbox/Faster Whisper/Rembg/ContentSkills MIT code with per-model terms; Upscayl AGPL-3.0. No tool, model, code, or text installed, downloaded, or copied; audit findings and an original manifest validator only |
+
 Product and company names (Cloudflare, GSAP, Reddit, ElevenLabs, and
 others) identify the subject of a workflow or a data source only. They
 do not imply endorsement, and vendor recommendations found upstream
