@@ -46,3 +46,47 @@ results instead of restarting from zero each session.
   step. Accepted, queued, or scheduled is progress, not completion.
 - A stopped stream stays stopped until the operator revives it by name;
   the latest instruction overrides earlier broad authorization.
+
+## Periodic agent health protocol
+
+A long-lived agent degrades in measurable ways: skills bloat and
+overlap, core memory grows into every session's context, and "done"
+reports drift away from evidence. The fix is not a third-party tool
+that deletes automatically; it is a periodic read-only inventory plus
+human decisions.
+
+1. **Read-only inventory first, always.** Count skill folders,
+   SKILL.md sizes, missing or broken frontmatter, duplicate or
+   near-duplicate names/descriptions, and core-memory size and
+   duplicate headings. The checker must not write or delete anything
+   in the workspace it inspects; secret-like patterns are reported
+   as counts per file only, values never displayed. Tools that read
+   secrets or auto-delete memory/skills are the highest risk: never
+   run them against the real workspace; take only the abstract
+   pattern, clean-room.
+2. **Written capacity limits.** More than 60 skill folders, a
+   SKILL.md over 20 KB, or core memory over 15 KB is a warning, not
+   a deletion verdict. Act in impact/risk order: fix frontmatter,
+   merge near-duplicate skills, split giant skills into skill plus
+   on-demand reference files, move memory detail into topic files
+   leaving summary plus pointer. Archive before deleting.
+3. **Mechanical evidence before claiming done.** Every "done" claim
+   points at machine-checkable evidence: the file exists at its
+   path, tests pass with their output, the commit or link is
+   verified by readback. A claim with no evidence, or missing
+   evidence, is reported as not done, not wrapped in confident
+   language.
+4. **Human review before delete/change.** Diagnosis and cleanup
+   proposals stay separate: the checker emits proposals ordered by
+   impact/risk, the operator decides. Before any cleanup: back up
+   workspace/skills/memory, write down the rollback, do one small
+   batch, verify, then continue.
+5. **Three roles only for high-risk decisions.** Proposer,
+   challenger, and evidence checker cost time and tokens; reserve
+   them for hard-to-reverse decisions (mass deletion, guardrail
+   changes, public publishing), not routine work. Routine work needs
+   only the mechanical evidence in point 3.
+6. **Measure, do not vibe.** Record before/after numbers for every
+   cleanup (skill count, memory bytes, near-duplicate pairs) in a
+   ledger; promote the lesson only when numbers improve without
+   regression.

@@ -55,3 +55,5 @@ Product and company names (Cloudflare, GSAP, Reddit, ElevenLabs, and
 others) identify the subject of a workflow or a data source only. They
 do not imply endorsement, and vendor recommendations found upstream
 were deliberately stripped during adaptation.
+
+| agent_memory_learning_loop (health protocol) | Public December 2026 post listing nine agent-health tools (operations kit, self-guide, skill manager, memory surgeon, LearnMuse, two doctor tools, Evidence-Pilot, three-role consensus); repositories audited read-only, code reading stopped partway by provider rate limit | Mixed and partly unverified at audit: three MIT licenses read in full, one MIT read, one repository with no LICENSE found, remaining license files not yet read. Abstract patterns only (read-only inventory, capacity limits, mechanical evidence, human review, backup/rollback); no upstream tool, code, text, or script installed, copied, or run |
